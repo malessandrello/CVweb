@@ -1,3 +1,4 @@
 # CVweb
-A web site of a CV
-This is my first web site. It is my resume.
+Personal portfolio of Mauricio Alessandrello — data analyst and PhD in Biotechnology.
+
+Live site: https://malessandrello.github.io/CVweb/
